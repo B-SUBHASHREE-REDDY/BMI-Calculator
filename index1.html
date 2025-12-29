@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="style1.css" />
+    <link rel="stylesheet" href="../styles1.css" />
+    <style>
+      /* ======= Reset & Base ======= */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        min-height: 100vh;
+        background: linear-gradient(135deg, #74ebd5, #acb6e5);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      /* ======= Container ======= */
+      .container {
+        background: #fff;
+        padding: 2.5rem;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        width: 350px;
+        text-align: center;
+      }
+
+      .container h1 {
+        margin-bottom: 1.5rem;
+        color: #333;
+        font-size: 1.8rem;
+      }
+
+      /* ======= Form ======= */
+      form p {
+        margin: 1rem 0;
+        text-align: left;
+      }
+
+      label {
+        display: block;
+        font-weight: 600;
+        color: #444;
+        margin-bottom: 0.4rem;
+      }
+
+      input {
+        width: 100%;
+        padding: 0.6rem;
+        border: 2px solid #ddd;
+        border-radius: 8px;
+        font-size: 1rem;
+        transition: 0.3s;
+      }
+
+      input:focus {
+        outline: none;
+        border-color: #74b9ff;
+        box-shadow: 0 0 5px #74b9ff;
+      }
+
+      /* ======= Button ======= */
+      button {
+        background: linear-gradient(135deg, #6a11cb, #2575fc);
+        color: white;
+        border: none;
+        border-radius: 25px;
+        padding: 0.7rem 2rem;
+        font-size: 1rem;
+        margin-top: 1rem;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      /* ======= Results ======= */
+      #results {
+        margin-top: 1.5rem;
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #333;
+      }
+
+      /* ======= Guide ======= */
+      #weight-guide {
+        margin-top: 2rem;
+        background: #f1f5ff;
+        padding: 1rem;
+        border-radius: 10px;
+        text-align: left;
+      }
+
+      #weight-guide h3 {
+        color: #2d3436;
+        margin-bottom: 0.5rem;
+      }
+
+      #weight-guide p {
+        color: #555;
+        margin: 0.3rem 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>BMI Calculator</h1>
+      <form>
+        <p>
+          <label for="height">Height in CM:</label>
+          <input type="text" id="height" placeholder="Enter height (cm)" />
+        </p>
+        <p>
+          <label for="weight">Weight in KG:</label>
+          <input type="text" id="weight" placeholder="Enter weight (kg)" />
+        </p>
+        <button type="button">Calculate</button>
+
+        <div id="results"></div>
+
+        <div id="weight-guide">
+          <h3>BMI Weight Guide</h3>
+          <p>Under Weight = Less than 18.6</p>
+          <p>Normal Range = 18.6 and 24.9</p>
+          <p>Overweight = Greater than 24.9</p>
+        </div>
+      </form>
+    </div>
+
+    <script src="index1.js"></script>
+  </body>
+</html>
